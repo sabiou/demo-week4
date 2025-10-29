@@ -1,0 +1,52 @@
+.DS_Store
+.atom/
+.dart_tool/
+.idea/
+.metadata
+.packages
+.pub-cache/
+.pub/
+.vscode/
+
+# Flutter/Dart
+build/
+coverage/
+flutter_*.png
+**/doc/api/
+
+# Android
+android/.gradle/
+android/captures/
+android/app/debug.keystore
+
+# iOS
+ios/Flutter/Generated.xcconfig
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.symlinks/
+ios/Pods/
+ios/build/
+ios/.generated/
+
+# Windows (if enabled)
+windows/flutter/generated_plugin_registrant.*
+
+# macOS (if enabled)
+macos/Flutter/GeneratedPluginRegistrant.*
+
+# Misc
+*.class
+*.lock
+*.log
+*.pyc
+*.swp
+*.tmp
+*.iml
+*.ipr
+*.iws
+*.keystore
+.flutter-plugins
+.flutter-plugins-dependencies
+.test-sessions/
